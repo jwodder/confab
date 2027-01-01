@@ -28,7 +28,7 @@ rustls-pki-types = "1.5.0"
 rustyline-async = "0.4.6"
 thiserror = "2.0.12"
 tokio = { version = "1.53.3", features = ["fs", "io-util", "macros", "net", "rt", "time"] }
-tokio-rustls = { version = "0.26.0", default-features = false, features = ["ring", "tls12"] }
+tokio-rustls = "0.26.6"
 tokio-util = { version = "0.7.11", features = ["codec"] }
 unicode-general-category = "1.0.0"
 
